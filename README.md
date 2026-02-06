@@ -1,6 +1,6 @@
 # Facturando - Portal de Pagos
 
-Solución de facturación moderna desarrollada para la prueba técnica, enfocada en una experiencia de usuario premium, fluida y eficiente.
+Solución de facturación moderna desarrollada para la prueba técnica, enfocada en una experiencia de usuario, fluida y eficiente.
 
 ## Características
 
@@ -17,12 +17,15 @@ Solución de facturación moderna desarrollada para la prueba técnica, enfocada
 -   **Iconos:** SVG Nativos y archivos svg
 -   **Fuentes:** Inter (Google Fonts)
 
-    npm install
-    # o
-    pnpm install
-    # o
-    yarn install
+## Instalación
 
+```bash
+pnpm install
+# o con npm
+npm install
+# o con yarn
+yarn install
+```
 -   **Nota:** Para el desarrollo del proyecto se utilizp pnpm
 
 2.  **Iniciar servidor de desarrollo:**
@@ -45,4 +48,5 @@ Solución de facturación moderna desarrollada para la prueba técnica, enfocada
     -   Click en "Pagar".
     -   Confirma la operación en el modal.
     -   Observa la actualización instantánea del estado.
-Desarrollado por Marcos.
+
+- Desarrollado por Marcos Alejandro Berrios Pancata .
