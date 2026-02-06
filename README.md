@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Facturando - Portal de Pagos
 
-## Getting Started
+Solución de facturación moderna desarrollada para la prueba técnica, enfocada en una experiencia de usuario premium, fluida y eficiente.
 
-First, run the development server:
+## Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+-   **Dashboard de Clientes:** Consulta de facturas simple ingresando el codigo del cliente.
+-   **Gestión de Estados:** Visualización clara de facturas pendientes y pagadas.
+-   **Pagos en Tiempo Real:** Simulación de pagos con actualizaciones optimistas de la interfaz.
+-   **Totalmente Responsivo:** Adaptable a dispositivos móviles y de escritorio.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack Tecnológico
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+-   **Framework:** Next.js 16+(App Router) React 19 
+-   **Lenguaje:** TypeScript
+-   **Estilos:** Tailwind CSS 4
+-   **Iconos:** SVG Nativos y archivos svg
+-   **Fuentes:** Inter (Google Fonts)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+    npm install
+    # o
+    pnpm install
+    # o
+    yarn install
 
-## Learn More
+-   **Nota:** Para el desarrollo del proyecto se utilizp pnpm
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2.  **Iniciar servidor de desarrollo:**
+    ```bash
+    npm run dev
+    
+3.  **Probar la aplicación:**
+    -   Abre `http://localhost:3000` en tu navegador.
+    -   Ingresa uno de los siguientes usuarios de prueba:
+        **usuario 1**
+        -   `admin@admin.com` (Marcos Berrios - Tiene facturas pendientes y pagadas)
+        -   `123456`
+        -   `123` (codigo de cliente para pagar facturas)
+        **usuario 2**
+        -   `admin2@admin.com` (Marcos Alejandro Pancata - Solo tiene una factura pendiente)
+        -   `123456`
+        -   `9933` (codigo de cliente para pagar facturas)
+4.  **Flujo de Pago:**
+    -   Identifica una factura con estado "Pendiente".
+    -   Click en "Pagar".
+    -   Confirma la operación en el modal.
+    -   Observa la actualización instantánea del estado.
+Desarrollado por Marcos.
